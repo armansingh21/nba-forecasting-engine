@@ -180,26 +180,3 @@ EV bet SAS: -0.228
 
 ---
 
-## Resume Bullets
-
-```
-Event-Contract Forecasting Engine | Python, FastAPI, PostgreSQL, scikit-learn, Docker
-github.com/armansingh21/nba-forecasting-engine
-
-- Built an NBA event-contract forecasting engine that ingests game data via nba_api,
-  engineers team-level rolling features, and generates win probability estimates for
-  binary outcome contracts on Kalshi, a CFTC-regulated prediction market exchange.
-
-- Trained an ensemble model (logistic regression + gradient boosting) achieving 71.6%
-  accuracy on a held-out test set, with a calibrated Brier score of 0.196.
-
-- Implemented home/away win rate splits after identifying that a constant home-court
-  feature had zero predictive power, improving ensemble accuracy by 0.6%.
-
-- Built a FastAPI service exposing /predict and /teams endpoints that fetch live Kalshi
-  market prices via RSA-signed API calls and return model probability, market implied
-  probability, and expected value per contract.
-
-- Containerized the PostgreSQL backend with Docker Compose storing 2,779 games across
-  two NBA seasons, with a data ingestion pipeline that hydrates the database on demand.
-```
